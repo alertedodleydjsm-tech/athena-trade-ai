@@ -1,0 +1,9 @@
+{
+  "name": "ATHENA TRADE AI",
+  "short_name": "ATHENA AI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080d18",
+  "theme_color": "#080d18",
+  "description": "Assistant d'analyse et journal de trading"
+}
